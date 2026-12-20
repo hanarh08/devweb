@@ -29,10 +29,13 @@
         </nav>
    </header>
 
-<main>
+ <main class="container">
     <section>
     <h2>MES PROJETS</h2>
 
+    <div class="row">
+
+    <div class="md:col-6">   
     <article class="projet">
     <h3>Site de l'équipe - Hana / Noa / Eva</h3>
     <p>Mes deux camarades et moi avons créé une page HTML de présentation de notre équipe. Chaque membre de l'équipe a dû travailler sur sa propre partie en suivant les instructions. Le site de l'équipe a été réalisé avec GitHub, le logiciel Terminal (Ubuntu inclus) mais aussi VS Code. Chacune de nous a fait au moins : une issue, une branche, des commits, puis une pull request relue par l'une de nous avant d'être fusionnée. Pour clôturer notre projet, nous avons été évalués lors d'une présentation orale.</p><ul>
@@ -40,11 +43,13 @@
     <li>CSS</li>
     <li>Linux</li>
     <li>Git</li>
-</ul>
+ </ul>
 
-<a href="https://hanarh08.github.io/site-equipe/" target="_blank">Voir le projet sur GitHub</a></article>
+ <a href="https://hanarh08.github.io/site-equipe/" target="_blank">Voir le projet sur GitHub</a></article>
+    </div>  
 
-<article class="projet">
+    <div class="md:col-6">   
+ <article class="projet">
     <h3>Déploiement du site d'équipe sur un serveur Linux</h3>
     <p>Avec la même équipe, nous avons repris notre site pour le déployer sur un serveur Linux : une machine virtuelle Ubuntu créée avec Multipass. Le site tourne dans un conteneur Docker et il est rendu accessible par nginx. De mon côté, je me suis occupée des réglages du dépôt et des issues, du dossier du site, du script Bash stats.sh et du README.</p>
     <ul>
@@ -54,7 +59,9 @@
         <li>nginx</li>
         <li>Docker</li>
     </ul>
-</article>
+    </article>
+    </div>
+    </div>
     </section>
 </main>
 <footer>
