@@ -9,10 +9,15 @@ header {
     display:flex;
     justify-content: space-between;
     align-items: center;
+    padding: 20px;
+}
+
+main, footer {
+    padding: 20px;
 }
 
 body {
-    font-family: 'Poppins', Helvetica, sans-serif;
+    font-family: Helvetica, sans-serif;
     color: #000000;
     background-color: #fffafe;
     }
