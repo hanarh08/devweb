@@ -5,13 +5,13 @@
 }
 
 header {
-    background-color: rgba(224, 176, 210, 0.687);
+    background-color: rgba(233, 207, 230, 0.687);
 }
 
 body {
     font-family: 'Poppins', Helvetica, sans-serif;
     color: #000000;
-    background-color: #f9e3fb;
+    background-color: #fffafe;
     }
 
 h1, h2 {
@@ -31,12 +31,12 @@ nav a {
 }
 
 img {
-    border: #000000 solid 2px;
+    border: #ffb1f2 solid 2px;
     border-radius: 50%;
 }
 
 button {
-    background-color: #7dcbff;
+    background-color: #ffaee7;
     color: #FFFFFF;
     border: none;
     padding: 10px 24px;
