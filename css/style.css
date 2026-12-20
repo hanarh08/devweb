@@ -6,9 +6,6 @@
 
 header {
     background-color: rgba(233, 207, 230, 0.687);
-    display:flex;
-    justify-content: space-between;
-    align-items: center;
     padding: 20px;
 }
 
@@ -72,4 +69,8 @@ form {
 
 form button {
     align-self: flex-end;
+}
+
+.navbar-nav {
+    margin-left: auto;
 }
