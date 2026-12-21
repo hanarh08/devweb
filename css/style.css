@@ -1,3 +1,10 @@
+:root {
+    --rose: #ffaee7;
+    --rose-clair: #fffafe;
+    --gris: #4d4d4e;
+    --encre: #000000;
+}
+
 * {
     box-sizing: border-box;
     margin: 0;
@@ -15,8 +22,8 @@ main, footer {
 
 body {
     font-family: Helvetica, sans-serif;
-    color: #000000;
-    background-color: #fffafe;
+    color: var(--encre);
+    background-color: var(--rose-clair);
     }
 
 h1, h2 {
@@ -49,7 +56,7 @@ img {
 }
 
 button {
-    background-color: #ffaee7;
+    background-color: var(--rose);
     color: #FFFFFF;
     border: none;
     padding: 10px 24px;
@@ -58,7 +65,7 @@ button {
 }
 
 button:hover {
-    background-color: #4d4d4e;
+    background-color: var(--gris);
 }
 
 form {
