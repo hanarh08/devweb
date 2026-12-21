@@ -8,6 +8,7 @@ Portfolio réalisé pour le cours de Dev Web
 - Contact : formulaire et liens
 
 ## Technologies
+- JavaScript (bouton mode sombre)
 - HTML ( balises header, nav, main, section, footer et formulaire)
 - CSS (variables, flexbox, media query pour petit format)
 - Bootstrap 6 (navbar, grille, cartes, boutons formulaire)
