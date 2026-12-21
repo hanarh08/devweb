@@ -94,3 +94,18 @@ form button {
 .presentation div {
     flex: 1;
 }
+
+@media (max-width: 768px) {
+    .presentation {
+        flex-direction: column;
+        align-items: flex-start;
+ }
+
+ .navbar-nav {
+    margin-left: 0;
+    align-items: flex-start;
+}
+
+.drawer-body {
+    padding: 20px;
+}
