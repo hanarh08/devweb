@@ -50,8 +50,13 @@ nav li {
     border: #C2C2C2 solid 2px;
     border-radius: 10px;
     margin-bottom: 20px;
+    display: flex;
+    flex-direction: column;
 }
 
+.projet a {
+    margin-top: auto;
+}
 img {
     border: #ffb1f2 solid 2px;
     border-radius: 50%;
