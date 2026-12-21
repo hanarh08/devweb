@@ -1,9 +1,10 @@
 :root {
-    --rose: #ffaee7;
-    --rose-clair: #fffafe;
-    --gris: #4d4d4e;
-    --encre: #000000;
-}
+    --creme: #FAF4E5;
+    --peche: #FFE8D6;
+    --rose: #B08B7F;
+    --sauge: #C7C3B0;
+    --cacao: #564138;
+    --bs-primary-bg: var(--rose);}
 
 * {
     box-sizing: border-box;
@@ -13,7 +14,7 @@
 
 
 header {
-    background-color: rgba(233, 207, 230, 0.687);
+    background-color: var(--peche);
     padding: 20px;
 }
 
@@ -24,17 +25,17 @@ main, footer {
 
 body {
     font-family: Helvetica, sans-serif;
-    color: var(--encre);
-    background-color: var(--rose-clair);
+    color: var(--cacao);
+    background-color: var(--creme);
     }
 
 h1, h2 {
-    color: rgb(0, 0, 0);
+    color: var(--cacao);
 }
 
 
 nav a {
-    color: #000000;
+    color: var(--cacao);
     text-decoration: none;
 }
 nav ul {
@@ -47,18 +48,19 @@ nav li {
 
 .projet {
     padding: 20px;
-    border: #C2C2C2 solid 2px;
+    border: var(--sauge) solid 2px;
     border-radius: 10px;
     margin-bottom: 20px;
     display: flex;
     flex-direction: column;
+    color: var(--cacao);
 }
 
 .projet a {
     margin-top: auto;
 }
 img {
-    border: #ffb1f2 solid 2px;
+    border: var(--rose) solid 2px;
     border-radius: 50%;
     max-width: 100%;
     height: auto;
@@ -74,7 +76,7 @@ button {
 }
 
 button:hover {
-    background-color: var(--gris);
+    background-color: var(--cacao);
 }
 
 form {
@@ -110,7 +112,7 @@ form button {
 }
 th, td {
     padding: 10px 20px;
-    border-bottom: 2px solid var(--rose);
+    border-bottom: 2px solid var(--sauge);
 }
 
 section {
