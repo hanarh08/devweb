@@ -11,6 +11,7 @@
     padding: 0;
 }
 
+
 header {
     background-color: rgba(233, 207, 230, 0.687);
     padding: 20px;
@@ -53,6 +54,8 @@ nav li {
 img {
     border: #ffb1f2 solid 2px;
     border-radius: 50%;
+    max-width: 100%;
+    height: auto;
 }
 
 button {
@@ -80,4 +83,14 @@ form button {
 
 .navbar-nav {
     margin-left: auto;
+}
+
+.presentation {
+    display: flex;
+    align-items: center;
+    gap: 32px;
+}
+
+.presentation div {
+    flex: 1;
 }
