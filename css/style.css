@@ -4,6 +4,7 @@
     --rose: #B08B7F;
     --sauge: #C7C3B0;
     --cacao: #564138;
+    --gris: #9A8F87;
     --bs-primary-bg: var(--rose);
 }
 
@@ -25,13 +26,18 @@ main, footer {
 }
 
 body {
-    font-family: Helvetica, sans-serif;
+    font-family: "Hanken Grotesk", Helvetica, sans-serif;
     color: var(--cacao);
     background-color: var(--creme);
 }
 
+.date {
+    color: var(--gris);
+}
+
 h1, h2 {
     color: var(--cacao);
+    font-family: "Playfair Display", serif;
 }
 
 
@@ -150,6 +156,14 @@ section {
     font-weight: 700;
 }
 
+.navbar-brand {
+    font-size: 28px;
+    font-weight: 600;
+}
+
+h2 {
+    margin-bottom: 16px;
+}
 @media (max-width: 768px) {
     .presentation {
         flex-direction: column;
