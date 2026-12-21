@@ -1,17 +1,17 @@
 # Portfolio de Hana Rhanim
 
-Portfolio réalisé dans le cadre du cours de Développement web 
-(Bachelor 1 Intelligence Artificielle, ECE Paris).
+Portfolio réalisé pour le cours de Dev Web
 
 ## Pages
-- Accueil : présentation
+- Accueil : présentation , compétences et parcours
 - Projets : site d'équipe et jeu du morpion
 - Contact : formulaire et liens
 
 ## Technologies
-- HTML
-- CSS (Flexbox)
-- Bootstrap
+- HTML ( balises header, nav, main, section, footer et formulaire)
+- CSS (variables, flexbox, media query pour petit format)
+- Bootstrap 6 (navbar, grille, cartes, boutons formulaire)
+- Google Fonts (Playfair Display et Hanken Grotesk)
 
 ## Site en ligne
 https://hanarh08.github.io/devweb/
