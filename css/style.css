@@ -100,7 +100,8 @@ form button {
     .presentation {
         flex-direction: column;
         align-items: flex-start;
- }
+    }
+}
 
  .navbar-nav {
     margin-left: 0;
