@@ -212,6 +212,10 @@ p a {
         align-items: flex-start;
     }
 
+th, td {
+    padding: 8px;
+}
+
 .separe {
     border-left: none;
     padding-left: 0;
