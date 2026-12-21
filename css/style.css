@@ -4,7 +4,8 @@
     --rose: #B08B7F;
     --sauge: #C7C3B0;
     --cacao: #564138;
-    --bs-primary-bg: var(--rose);}
+    --bs-primary-bg: var(--rose);
+}
 
 * {
     box-sizing: border-box;
@@ -27,7 +28,7 @@ body {
     font-family: Helvetica, sans-serif;
     color: var(--cacao);
     background-color: var(--creme);
-    }
+}
 
 h1, h2 {
     color: var(--cacao);
@@ -42,9 +43,11 @@ nav ul {
     display: flex;
     gap: 24px;
 }
+
 nav li {
     display: inline-block;
 }
+
 
 .projet {
     padding: 20px;
@@ -125,7 +128,7 @@ section {
 
 .competences {
     display: flex;
-    gap: 40px;
+    gap: 50px;
     flex-wrap: wrap;
     margin-top: 20px;
 }
@@ -134,12 +137,17 @@ section {
     display: flex;
     flex-direction: column;
     align-items: center;
-    gap: 8px;
+    gap: 12px;
 }
 
 .logo {
     border: none;
     border-radius: 12px;
+}
+
+.technos {
+    margin-top: 16px;
+    font-weight: 700;
 }
 
 @media (max-width: 768px) {
